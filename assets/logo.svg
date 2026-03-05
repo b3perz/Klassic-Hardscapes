@@ -1,16 +1,17 @@
 <svg viewBox="0 0 320 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <!-- Mark: Stylized K within stone block -->
-  <rect x="4" y="4" width="72" height="72" rx="2" stroke="#A0785A" stroke-width="2.5" fill="none"/>
+  <!-- Mark: Bold K monogram in stone slab -->
+  <rect x="2" y="2" width="76" height="76" fill="#2C2C2C"/>
+  <rect x="2" y="2" width="76" height="76" stroke="#A0785A" stroke-width="3" fill="none"/>
 
-  <!-- Inner geometric K letterform -->
-  <path d="M24 60V20" stroke="#2C2C2C" stroke-width="3" stroke-linecap="round"/>
-  <path d="M24 40L48 20" stroke="#2C2C2C" stroke-width="3" stroke-linecap="round"/>
-  <path d="M24 40L48 60" stroke="#2C2C2C" stroke-width="3" stroke-linecap="round"/>
+  <!-- Bold K letterform -->
+  <path d="M22 18v44" stroke="#F5F0EB" stroke-width="5" stroke-linecap="square"/>
+  <path d="M27 40L50 18" stroke="#F5F0EB" stroke-width="5" stroke-linecap="square"/>
+  <path d="M27 40L50 62" stroke="#F5F0EB" stroke-width="5" stroke-linecap="square"/>
 
-  <!-- Accent: horizontal ground line -->
-  <line x1="16" y1="66" x2="64" y2="66" stroke="#A0785A" stroke-width="2"/>
+  <!-- Accent bar -->
+  <rect x="2" y="68" width="76" height="10" fill="#A0785A"/>
 
   <!-- Wordmark -->
-  <text x="92" y="38" font-family="'Cormorant Garamond', Georgia, serif" font-size="28" font-weight="400" letter-spacing="0.06em" fill="#2C2C2C">KLASSIC</text>
-  <text x="92" y="62" font-family="'Inter', sans-serif" font-size="12" font-weight="500" letter-spacing="0.28em" fill="#8A8A8A">HARDSCAPES</text>
+  <text x="96" y="35" font-family="'Cormorant Garamond', Georgia, serif" font-size="32" font-weight="500" letter-spacing="0.12em" fill="#2C2C2C">KLASSIC</text>
+  <text x="96" y="60" font-family="'Inter', sans-serif" font-size="11" font-weight="600" letter-spacing="0.32em" fill="#A0785A">HARDSCAPES</text>
 </svg>
